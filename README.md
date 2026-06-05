@@ -1,7 +1,7 @@
 # PCOS Prediction App
 
-![Patient Information Input](app_input.png)
-![PCOS Risk Level Output](app_output.png)
+![Patient Information Input](app_input.jpeg)
+![PCOS Risk Level Output](app_output.jpeg)
 
 ## Overview
 
