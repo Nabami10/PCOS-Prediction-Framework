@@ -1,5 +1,8 @@
 # PCOS Prediction App
 
+![Patient Information Input](app_input.png)
+![PCOS Risk Level Output](app_output.png)
+
 ## Overview
 
 This project implements a PCOS risk prediction application with a Streamlit front end and a CatBoost machine learning model. The system is designed to collect patient clinical and lifestyle information, compute a risk probability for Polycystic Ovary Syndrome (PCOS), and generate a PDF summary report.
